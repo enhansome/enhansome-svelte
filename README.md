@@ -69,8 +69,8 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ### Official Resources
 
-* [GitHub Repo](https://github.com/sveltejs/svelte) ⭐ 89,990 | 🐛 1,075 | 🌐 JavaScript | 📅 2026-11-30
-* [Changelog](https://github.com/sveltejs/svelte/blob/master/packages/svelte/CHANGELOG.md) ⭐ 89,990 | 🐛 1,075 | 🌐 JavaScript | 📅 2026-11-30
+* [GitHub Repo](https://github.com/sveltejs/svelte) ⭐ 90,076 | 🐛 1,083 | 🌐 JavaScript | 📅 2026-12-01
+* [Changelog](https://github.com/sveltejs/svelte/blob/master/packages/svelte/CHANGELOG.md) ⭐ 90,076 | 🐛 1,083 | 🌐 JavaScript | 📅 2026-12-01
 * [Official Guide](https://svelte.dev/tutorial)
 * [API Reference](https://svelte.dev/docs)
 
@@ -113,7 +113,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ### Preprocessing
 
-* [MDSveX](https://github.com/pngwn/MDsveX) ⭐ 3,096 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-26 - Preprocessor for MDX markdown.
+* [MDSveX](https://github.com/pngwn/MDsveX) ⭐ 3,098 | 🐛 60 | 🌐 TypeScript | 📅 2026-12-01 - Preprocessor for MDX markdown.
 * [svelte-preprocess](https://github.com/sveltejs/svelte-preprocess) ⭐ 1,794 | 🐛 90 | 🌐 TypeScript | 📅 2026-05-25 - A preprocessor for PostCSS, SCSS, Less, Stylus, Coffeescript, TypeScript, Pug and much more.
 * [modular-css](https://github.com/tivac/modular-css/tree/main/packages/svelte) ⭐ 289 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-09 - Preprocessor support for modular-css.
 * [svelte-switch-case](https://github.com/l-portet/svelte-switch-case) ⭐ 163 | 🐛 1 | 🌐 TypeScript | 📅 2023-06-23 - Switch case syntax for Svelte.
@@ -140,18 +140,18 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ## UI Libraries
 
-* [Melt UI](https://github.com/melt-ui/melt-ui) ⭐ 4,193 | 🐛 123 | 🌐 TypeScript | 📅 2025-09-30 - A collection of accessible, reusable, and composable headless component builders and utilities.
+* [Melt UI](https://github.com/melt-ui/melt-ui) ⭐ 4,194 | 🐛 123 | 🌐 TypeScript | 📅 2025-09-30 - A collection of accessible, reusable, and composable headless component builders and utilities.
 * [Svelte Material UI](https://github.com/hperrin/svelte-material-ui) ⭐ 3,445 | 🐛 72 | 🌐 SCSS | 📅 2026-10-16 - Material UI Components.
-* [carbon-components-svelte](https://github.com/IBM/carbon-components-svelte) ⭐ 2,925 | 🐛 174 | 🌐 TypeScript | 📅 2026-11-30 - Svelte implementation of the IBM Carbon Design System.
+* [carbon-components-svelte](https://github.com/IBM/carbon-components-svelte) ⭐ 2,925 | 🐛 176 | 🌐 TypeScript | 📅 2026-12-01 - Svelte implementation of the IBM Carbon Design System.
 * [Smelte](https://github.com/matyunya/smelte) ⭐ 1,544 | 🐛 110 | 🌐 Svelte | 📅 2025-02-17 - UI framework with material components built with Tailwind CSS. *(pre-v5)*
-* [Svelte UX](https://github.com/techniq/svelte-ux) ⭐ 1,128 | 🐛 127 | 🌐 Svelte | 📅 2026-11-26 - Large collection of components, actions, stores, and utilities to build highly interactive applications
+* [Svelte UX](https://github.com/techniq/svelte-ux) ⭐ 1,128 | 🐛 127 | 🌐 Svelte | 📅 2026-11-30 - Large collection of components, actions, stores, and utilities to build highly interactive applications
 * [attractions](https://github.com/illright/attractions) ⚠️ Archived - A pretty cool and modern UI kit. *(pre-v5)*
-* [AgnosticUI](https://github.com/agnosticui/agnosticui) ⭐ 832 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 - Accessible Svelte Component Primitives (that also work with React, Vue 3, and Angular).
-* [M3 Svelte](https://github.com/KTibow/m3-svelte) ⭐ 475 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-09 - Robust component library implementing Material Design 3
-* [SVAR Core for Svelte](https://github.com/svar-widgets/core) ⭐ 274 | 🐛 12 | 🌐 Svelte | 📅 2026-11-05 - A collection of 20+ Svelte UI components for building fast-performing, interactive and responsive web apps.
+* [AgnosticUI](https://github.com/agnosticui/agnosticui) ⭐ 833 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - Accessible Svelte Component Primitives (that also work with React, Vue 3, and Angular).
+* [M3 Svelte](https://github.com/KTibow/m3-svelte) ⭐ 475 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - Robust component library implementing Material Design 3
+* [SVAR Core for Svelte](https://github.com/svar-widgets/core) ⭐ 274 | 🐛 12 | 🌐 Svelte | 📅 2026-11-30 - A collection of 20+ Svelte UI components for building fast-performing, interactive and responsive web apps.
 * [Sveltestrap](https://github.com/sveltestrap/sveltestrap) ⭐ 218 | 🐛 10 | 🌐 Svelte | 📅 2026-11-25 - Bootstrap 4 & 5 components.
 * [ionic-svelte](https://github.com/Tommertom/svelte-ionic-app) ⭐ 86 | 🐛 0 | 🌐 Svelte | 📅 2025-11-16 - Svelte integration with Ionic's UI for mobile app development, including many starters.
-* [AgentsKit](https://github.com/AgentsKit-io/agentskit) ⭐ 42 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-29 - Headless chat and agent components plus a store for building AI apps in Svelte, with a framework-agnostic core supporting streaming, tools, memory and RAG.
+* [AgentsKit](https://github.com/AgentsKit-io/agentskit) ⭐ 42 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-30 - Headless chat and agent components plus a store for building AI apps in Svelte, with a framework-agnostic core supporting streaming, tools, memory and RAG.
 * [lomer-ui](https://ui.lomer.dev) - A dead-simple CLI tool to instantly kickstart your components.
 * [shadcn-svelte](https://www.shadcn-svelte.com/) - Beautifully designed components that you can copy and paste into your apps.
 * [SvelteUI](https://svelteui.dev/) - all inclusive Svelte library - Components, Actions, Utilities, Animations.
@@ -178,10 +178,10 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 * [svelte-table](https://github.com/dasDaniel/svelte-table) ⭐ 559 | 🐛 5 | 🌐 Svelte | 📅 2025-07-10 - A table implementation that allows sorting and filtering.
 * [SVAR DataGrid](https://github.com/svar-widgets/grid) ⭐ 229 | 🐛 31 | 🌐 Svelte | 📅 2026-11-07 - A Svelte datagrid with in-cell editing, sorting, context menu, collapsible and frozen columns, tree data view, paging and virtual scrolling.
 * [powertable](https://github.com/muonw/powertable) ⭐ 221 | 🐛 11 | 🌐 Svelte | 📅 2023-09-09 - PowerTable is a JavaScript component that turns JSON data into an interactive HTML table. This facilitates manual inspection, sorting, filtering, searching, and editing of the data.
-* [svelte-datagrid](https://github.com/revolist/svelte-datagrid) ⭐ 148 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-22 - Powerful data grid library based on [revogrid](https://rv-grid.com) with best features from Excel.
+* [svelte-datagrid](https://github.com/revolist/svelte-datagrid) ⭐ 148 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Powerful data grid library based on [revogrid](https://rv-grid.com) with best features from Excel.
 * [svelte-generic-crud-table](https://github.com/ivosdc/svelte-generic-crud-table) ⭐ 67 | 🐛 3 | 🌐 JavaScript | 📅 2024-08-30 - Agnostic web-component for object-arrays with CRUD functionality. Sort and resize columns. Multiple tables per page.
 * [svelte-pivottable](https://github.com/jjagielka/svelte-pivottable) ⭐ 45 | 🐛 1 | 🌐 Svelte | 📅 2026-03-31 - Svelte-based pivot table library with drag'n'drop functionality.
-* [@wjfe/dataview](https://github.com/WJSoftware/wjfe-dataview) ⭐ 23 | 🐛 2 | 🌐 TypeScript | 📅 2026-08-27 - Table for data visualization purposes with advanced features like column pinning, and the only component in the world that does cross-table column position synchronization for master-child scenarios.
+* [@wjfe/dataview](https://github.com/WJSoftware/wjfe-dataview) ⭐ 23 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Table for data visualization purposes with advanced features like column pinning, and the only component in the world that does cross-table column position synchronization for master-child scenarios.
 * [svelte-generic-table-pager](https://github.com/ivosdc/svelte-generic-table-pager) ⭐ 4 | 🐛 2 | 🌐 Svelte | 📅 2023-12-26 - Svelte-generic-crud-table with paginator.
 
 ### Notification
@@ -191,26 +191,26 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 * [svelte-sonner](https://github.com/wobsoriano/svelte-sonner) ⭐ 1,302 | 🐛 26 | 🌐 Svelte | 📅 2026-11-02 - An opinionated toast component for Svelte.
 * [svelte-french-toast](https://github.com/kbrgl/svelte-french-toast) ⭐ 1,060 | 🐛 36 | 🌐 Svelte | 📅 2026-05-15 - Buttery smooth toast notifications for Svelte, inspired by React Hot Toast. Lightweight, customizable, and beautiful by default.
 * [@zerodevx/svelte-toast](https://github.com/zerodevx/svelte-toast) ⭐ 896 | 🐛 31 | 🌐 Svelte | 📅 2025-01-22 - Simple elegant toast notifications.
-* [Ding](https://github.com/YusufCeng1z/ding) ⭐ 870 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Zero-dependency toast notifications for Svelte 5 with spring physics, where one toast stays on screen and a new call morphs it in place instead of stacking.
-* [svelte-notifications](https://github.com/beyonk-adventures/svelte-notifications) ⭐ 317 | 🐛 21 | 🌐 Svelte | 📅 2026-10-22 - Toast notifications component that can be used in any JS application.
+* [Ding](https://github.com/YusufCeng1z/ding) ⭐ 883 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Zero-dependency toast notifications for Svelte 5 with spring physics, where one toast stays on screen and a new call morphs it in place instead of stacking.
+* [svelte-notifications](https://github.com/beyonk-adventures/svelte-notifications) ⭐ 317 | 🐛 21 | 🌐 Svelte | 📅 2026-12-01 - Toast notifications component that can be used in any JS application.
 * [svelte-favicon-badge](https://github.com/kevmodrome/svelte-favicon-badge) ⭐ 103 | 🐛 4 | 🌐 JavaScript | 📅 2024-09-26 - A custom component that adds a favicon and a badge that you can use to show for example number of unread messages, etc.
 
 ### Grid
 
 * [svelte-flex](https://github.com/himynameisdave/svelte-flex) ⭐ 82 | 🐛 14 | 🌐 TypeScript | 📅 2024-11-08 - A simple and reusable flexbox component for Svelte.
-* [svelte-grid-responsive](https://github.com/andrelmlins/svelte-grid-responsive) ⭐ 58 | 🐛 5 | 🌐 Svelte | 📅 2026-11-05 - Bootstrap-inspired responsive grid system.
+* [svelte-grid-responsive](https://github.com/andrelmlins/svelte-grid-responsive) ⭐ 58 | 🐛 3 | 🌐 Svelte | 📅 2026-12-01 - Bootstrap-inspired responsive grid system.
 
 ### Icons
 
-* [lucide-svelte](https://github.com/lucide-icons/lucide) ⭐ 26,102 | 🐛 285 | 🌐 TypeScript | 📅 2026-11-29 - Implementation of the lucide icon library for svelte applications.
-* [unplugin-icons](https://github.com/unplugin/unplugin-icons) ⭐ 4,963 | 🐛 88 | 🌐 TypeScript | 📅 2026-09-11 - Access thousands of icons as components on-demand universally.
-* [@thesvg/svelte](https://github.com/glincker/thesvg) ⭐ 3,068 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-28 - 5,600+ SVG brand and cloud icon components for Svelte. AWS, Azure, GCP, and 4,000+ brand logos.
+* [lucide-svelte](https://github.com/lucide-icons/lucide) ⭐ 26,183 | 🐛 258 | 🌐 TypeScript | 📅 2026-12-01 - Implementation of the lucide icon library for svelte applications.
+* [unplugin-icons](https://github.com/unplugin/unplugin-icons) ⭐ 4,961 | 🐛 88 | 🌐 TypeScript | 📅 2026-09-11 - Access thousands of icons as components on-demand universally.
+* [@thesvg/svelte](https://github.com/glincker/thesvg) ⭐ 3,079 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-01 - 5,600+ SVG brand and cloud icon components for Svelte. AWS, Azure, GCP, and 4,000+ brand logos.
 * [svelte-awesome](https://github.com/RobBrazier/svelte-awesome) ⭐ 507 | 🐛 10 | 🌐 TypeScript | 📅 2025-04-21 - Awesome SVG icon component, built with Font Awesome icons.
 * [moving icons](https://github.com/jis3r/icons) ⭐ 469 | 🐛 7 | 🌐 Svelte | 📅 2026-11-16 - A collection of beautifully crafted, animated Lucide icons.
 * [svelte-fa](https://github.com/Cweili/svelte-fa) ⭐ 399 | 🐛 14 | 🌐 Svelte | 📅 2025-11-17 - Tiny FontAwesome 5 and 6 component.
 * [svelte-icons](https://github.com/AnxiousDarkly/svelte-icons) ⭐ 291 | 🐛 48 | 🌐 Svelte | 📅 2023-02-13 - Icon components.
 * [steeze-ui/icons](https://github.com/steeze-ui/icons) ⭐ 198 | 🐛 8 | 🌐 TypeScript | 📅 2024-11-20 - Effortless Icon Packs & Components for Svelte, React, Vue and more.
-* [favicons.page](https://github.com/peleda-app/favicons/tree/main/clients/js) ⭐ 96 | 🐛 0 | 🌐 Rust | 📅 2026-11-28 - A `use:favicon` action that shows any website's icon as a sandboxed SVG, served by a privacy-first, self-hostable favicon service.
+* [favicons.page](https://github.com/peleda-app/favicons/tree/main/clients/js) ⭐ 106 | 🐛 1 | 🌐 Rust | 📅 2026-11-28 - A `use:favicon` action that shows any website's icon as a sandboxed SVG, served by a privacy-first, self-hostable favicon service.
 * [svelte-icons-pack](https://github.com/leshak/svelte-icons-pack) ⭐ 73 | 🐛 1 | 🌐 TypeScript | 📅 2024-03-27 - Based on <https://github.com/react-icons/react-icons> ⭐ 12,702 | 🐛 244 | 🌐 TypeScript | 📅 2026-10-23.
 * [svelte-heroicons](https://github.com/krowten/svelte-heroicons) ⭐ 19 | 🐛 0 | 🌐 Svelte | 📅 2026-10-28 - Icons, crafted by the creators of Tailwind CSS.
 * [hugeicons](https://github.com/hugeicons/svelte) ⚠️ Archived - Beautiful, production-ready icon package for Svelte with complete icon coverage.
@@ -222,7 +222,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 *Display non-editable events in a calendar.*
 
-* [@schedule-x/svelte](https://github.com/schedule-x/schedule-x) ⭐ 2,614 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-25 - A material design event calendar library.
+* [@schedule-x/svelte](https://github.com/schedule-x/schedule-x) ⭐ 2,614 | 🐛 69 | 🌐 TypeScript | 📅 2026-12-01 - A material design event calendar library.
 * [svelte-calendar](https://github.com/6eDesign/svelte-calendar) ⭐ 540 | 🐛 34 | 🌐 Svelte | 📅 2022-10-10 - A lightweight datepicker with neat animations and a unique UX.
 * [date-picker-svelte](https://github.com/probablykasper/date-picker-svelte) ⭐ 337 | 🐛 2 | 🌐 Svelte | 📅 2026-09-04 - A date and time picker for Svelte with clean UX.
 * [svelte-fullcalendar](https://github.com/YogliB/svelte-fullcalendar) ⚠️ Archived - A component wrapper around FullCalendar.
@@ -230,7 +230,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 ### Maps
 
 * [svelte-maplibre](https://github.com/dimfeld/svelte-maplibre) ⭐ 522 | 🐛 29 | 🌐 Svelte | 📅 2026-11-28 - Svelte bindings for the MapLibre mapping library.
-* [svelte-mapbox](https://github.com/beyonk-adventures/svelte-mapbox) ⭐ 367 | 🐛 3 | 🌐 Svelte | 📅 2026-10-22 - MapBox map and autocomplete components.
+* [svelte-mapbox](https://github.com/beyonk-adventures/svelte-mapbox) ⭐ 367 | 🐛 3 | 🌐 Svelte | 📅 2026-12-01 - MapBox map and autocomplete components.
 * [svelte-googlemaps](https://github.com/beyonk-adventures/svelte-googlemaps) ⭐ 82 | 🐛 13 | 🌐 Svelte | 📅 2026-07-08 - Google Maps component.
 * [leaflet-svelte](https://github.com/anoram/leaflet-svelte) ⭐ 50 | 🐛 4 | 🌐 HTML | 📅 2021-02-05 - Svelte wrapper for Leaflet.
 * [esri-svelte](https://github.com/gavinr-maps/esri-svelte-example) ⭐ 15 | 🐛 6 | 🌐 Svelte | 📅 2025-03-19 - Web application that shows how to use the ArcGIS API for JavaScript with Svelte.
@@ -238,9 +238,9 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 ### Charts
 
 * [Layer Cake](https://github.com/mhkeller/layercake) ⭐ 1,799 | 🐛 2 | 🌐 Svelte | 📅 2026-10-20 - A framework for mostly-reusable graphics with svelte
-* [LayerChart](https://github.com/techniq/layerchart) ⭐ 1,387 | 🐛 71 | 🌐 TypeScript | 📅 2026-11-29 - Large collection of composable Svelte components to build a wide range of visualizations, built upon Layer Cake
+* [LayerChart](https://github.com/techniq/layerchart) ⭐ 1,386 | 🐛 71 | 🌐 TypeScript | 📅 2026-11-29 - Large collection of composable Svelte components to build a wide range of visualizations, built upon Layer Cake
 * [svelte-frappe-charts](https://github.com/himynameisdave/svelte-frappe-charts) ⭐ 320 | 🐛 13 | 🌐 Svelte | 📅 2026-05-15 - Svelte bindings for frappe-charts.
-* [SVAR Gantt Chart](https://github.com/svar-widgets/gantt) ⭐ 262 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-08 - An interactive, customizable Gantt chart component written in Svelte
+* [SVAR Gantt Chart](https://github.com/svar-widgets/gantt) ⭐ 263 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-08 - An interactive, customizable Gantt chart component written in Svelte
 
 ### Graphs
 
@@ -248,8 +248,8 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ### Miscellaneous
 
-* [number-flow](https://github.com/barvian/number-flow) ⭐ 7,848 | 🐛 18 | 🌐 TypeScript | 📅 2026-09-20 - A component to transition, format, and localize numbers.
-* [File Viewer](https://github.com/flyfish-dev/file-viewer/tree/main/packages/components/svelte) ⭐ 3,132 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-29 - An offline-first Svelte component that previews 206 file extensions with lazy renderer presets and no server-side conversion.
+* [number-flow](https://github.com/barvian/number-flow) ⭐ 7,855 | 🐛 18 | 🌐 TypeScript | 📅 2026-09-20 - A component to transition, format, and localize numbers.
+* [File Viewer](https://github.com/flyfish-dev/file-viewer/tree/main/packages/components/svelte) ⭐ 3,147 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29 - An offline-first Svelte component that previews 206 file extensions with lazy renderer presets and no server-side conversion.
 * [svelte-splitpanes](https://github.com/orefalo/svelte-splitpanes) ⭐ 481 | 🐛 17 | 🌐 Svelte | 📅 2026-09-16 - Full featured resizeable views panels.
 * [svelte-stepper](https://github.com/efstajas/svelte-stepper) ⭐ 176 | 🐛 6 | 🌐 Svelte | 📅 2025-09-22 - A Svelte component for building animated step flows.
 * [svelte-streamdown](https://github.com/beynar/svelte-streamdown) ⭐ 108 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-08 - Port of [streamdown](https://streamdown.ai/). An all in one markdown renderer optimized for streaming with built in styles, math, mermaid, code highlighting support and more.
@@ -269,10 +269,10 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 *Templates / boilerplate / starter kits / stack ensemble / Yeoman generator.*
 
-* [create-vite](https://github.com/vitejs/vite/tree/main/packages/create-vite#readme) ⭐ 84,210 | 🐛 838 | 🌐 TypeScript | 📅 2026-11-30 - Generates scaffold for a vite + svelte app.
-* [create-svelte](https://github.com/sveltejs/kit/tree/master/packages/create-svelte#readme) ⭐ 20,932 | 🐛 936 | 🌐 JavaScript | 📅 2026-11-29 - A CLI for creating a new SvelteKit project.
+* [create-vite](https://github.com/vitejs/vite/tree/main/packages/create-vite#readme) ⭐ 84,252 | 🐛 840 | 🌐 TypeScript | 📅 2026-12-01 - Generates scaffold for a vite + svelte app.
+* [create-svelte](https://github.com/sveltejs/kit/tree/master/packages/create-svelte#readme) ⭐ 20,931 | 🐛 937 | 🌐 JavaScript | 📅 2026-12-01 - A CLI for creating a new SvelteKit project.
 * [saasstarter](https://github.com/CriticalMoments/CMSaasStarter) ⭐ 2,374 | 🐛 15 | 🌐 Svelte | 📅 2026-03-21 - A open source, fast, and free to host Svelte SaaS template.
-* [Svelte Commerce](https://github.com/itswadesh/svelte-commerce) ⭐ 1,832 | 🐛 1 | 🌐 Svelte | 📅 2026-11-29 - A headless SvelteKit storefront that connects to Shopify, WooCommerce, Medusa, Saleor, Vendure and 21 other ecommerce backends through swappable connector packages.
+* [Svelte Commerce](https://github.com/itswadesh/svelte-commerce) ⭐ 1,832 | 🐛 1 | 🌐 Svelte | 📅 2026-12-01 - A headless SvelteKit storefront that connects to Shopify, WooCommerce, Medusa, Saleor, Vendure and 21 other ecommerce backends through swappable connector packages.
 * [svelte-pwa-template](https://github.com/tretapey/svelte-pwa) ⭐ 224 | 🐛 3 | 🌐 JavaScript | 📅 2024-08-30 - A starter template for PWAs based in the official Template. *(pre-v5)*
 * [microfolio](https://github.com/aker-dev/microfolio) ⭐ 148 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - A static portfolio generator for creatives built with SvelteKit and Tailwind CSS 4, where content is just folders and Markdown files instead of a database, with interactive maps, EXIF metadata extraction and no tracking.
 * [svelte-docs-starter](https://github.com/code-gio/svelte-docs-starter) ⭐ 94 | 🐛 3 | 🌐 Svelte | 📅 2026-03-23 - A modern documentation template built with Svelte 5, MDSvex, and Tailwind CSS.
@@ -298,7 +298,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ### Forms
 
-* [vest](https://github.com/ealush/vest) ⭐ 2,667 | 🐛 76 | 🌐 TypeScript | 📅 2026-11-29 - 🦺 Declarative form validation framework inspired by unit testing.
+* [vest](https://github.com/ealush/vest) ⭐ 2,667 | 🐛 76 | 🌐 TypeScript | 📅 2026-12-01 - 🦺 Declarative form validation framework inspired by unit testing.
 * [svelte-formly](https://github.com/arabdevelop/svelte-formly) ⭐ 254 | 🐛 11 | 🌐 Svelte | 📅 2023-10-06 - A good solution to generate and control a dynamic forms using core and custom rules with customize styles. *(pre-v5)*
 * [svelte-form-builder](https://github.com/pragmatic-engineering/svelte-form-builder-community) ⭐ 74 | 🐛 5 | 🌐 Svelte | 📅 2026-10-07 - A No-code Drag n Drop Form Builder built for Svelte.
 * [Superforms](https://superforms.rocks) - SvelteKit library for handling server and client validation, and client-side display of forms.
@@ -317,7 +317,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 ### HTTP Requests
 
 * [sswr](https://github.com/ConsoleTVs/sswr) ⭐ 295 | 🐛 16 | 🌐 TypeScript | 📅 2026-06-14 - Svelte stale while revalidate (SWR) data fetching strategy.
-* [@stitchapi/svelte](https://github.com/rejifald/StitchAPI/tree/main/packages/svelte) ⭐ 21 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-23 - Streaming-first StitchAPI bindings: typed, validated `stitchStore` / `stitchStreamStore` Svelte stores that re-render as response deltas arrive.
+* [@stitchapi/svelte](https://github.com/rejifald/StitchAPI/tree/main/packages/svelte) ⭐ 21 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-30 - Streaming-first StitchAPI bindings: typed, validated `stitchStore` / `stitchStreamStore` Svelte stores that re-render as response deltas arrive.
 * [svelte-query](https://sveltequery.vercel.app/) - Fetch, cache and update data in your Svelte applications all without touching any "global state".
 * [tanstack-svelte-query](https://tanstack.com/query/latest/docs/svelte/overview) - Framework agnostic type-safe query and mutation library for Svelte.
 
@@ -346,11 +346,11 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 ### Internationalization
 
 * [svelte-i18n](https://github.com/kaisermann/svelte-i18n) ⭐ 1,378 | 🐛 74 | 🌐 TypeScript | 📅 2024-10-21 - Internationalization library for Svelte.
-* [svelte-intlayer](https://github.com/aymericzip/intlayer) ⭐ 868 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-30 - Per-component i18n focused on bundle size. Declarative + compiler based i18n.
-* [sveltekit-i18n](https://github.com/jarda-svoboda/sveltekit-i18n) ⭐ 577 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-29 - For integrating [i18n](https://www.npmjs.com/package/i18n) style localization in SvelteKit.
-* [wuchale](https://github.com/K1DV5/wuchale) ⭐ 424 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-07 - Internationalization library that lets you just write your code, no function calls or other ceremonies needed.
+* [svelte-intlayer](https://github.com/aymericzip/intlayer) ⭐ 868 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-01 - Per-component i18n focused on bundle size. Declarative + compiler based i18n.
+* [sveltekit-i18n](https://github.com/jarda-svoboda/sveltekit-i18n) ⭐ 576 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-29 - For integrating [i18n](https://www.npmjs.com/package/i18n) style localization in SvelteKit.
+* [wuchale](https://github.com/K1DV5/wuchale) ⭐ 424 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-30 - Internationalization library that lets you just write your code, no function calls or other ceremonies needed.
 * [@tolgee/svelte](https://github.com/tolgee/tolgee-js/tree/main/packages/svelte) ⭐ 261 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-27 - Web-based localization tool enabling users to translate directly in the Svelte app they develop.
-* [svelte-fluent](https://github.com/nubolab-ffwd/svelte-fluent) ⭐ 114 | 🐛 16 | 🌐 Svelte | 📅 2026-11-28 - Components for easy integration of [Fluent](https://projectfluent.org/) localization.
+* [svelte-fluent](https://github.com/nubolab-ffwd/svelte-fluent) ⭐ 114 | 🐛 16 | 🌐 Svelte | 📅 2026-12-01 - Components for easy integration of [Fluent](https://projectfluent.org/) localization.
 * [@i18n-pro/svelte](https://github.com/i18n-pro/svelte) ⭐ 8 | 🐛 1 | 🌐 TypeScript | 📅 2025-09-06 - Lightweight, simple, flexible, automatic translation internationalization tool for Svelte.
 * [VoerkaI18n](https://zhangfisher.github.io/voerka-i18n/) - Internationalization solution for `Javascript/Typescript/Vue/React/Solidjs/SvelteJs/ReactNative`
 * [ParaglideJS](https://inlang.com/m/dxnzrydw/library-inlang-paraglideJsAdapterSvelteKit) - Tiny, typesafe i18n library with translated links out of the box.
@@ -364,7 +364,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 * [tinro](https://github.com/AlexxNB/tinro) ⚠️ Archived - A tiny, dependency free and highly declarative router.
 * [svelte-router-spa](https://github.com/jorgegorka/svelte-router) ⭐ 538 | 🐛 32 | 🌐 JavaScript | 📅 2024-06-18 - Router adds routing to your Single Page Applications (SPA). Includes localisation, guards and nested layouts.
 * [svelte5-router](https://github.com/mateothegreat/svelte5-router) ⭐ 307 | 🐛 27 | 🌐 TypeScript | 📅 2025-10-29 - First Svelte 5 SPA router with nesting, hooks, and more.. Use components, snippets, or both!
-* [sv-router](https://github.com/colinlienard/sv-router) ⭐ 224 | 🐛 10 | 🌐 JavaScript | 📅 2026-11-29 - Type-safe SPA router with file-based or code-based routing.
+* [sv-router](https://github.com/colinlienard/sv-router) ⭐ 224 | 🐛 11 | 🌐 JavaScript | 📅 2026-12-01 - Type-safe SPA router with file-based or code-based routing.
 * [Elegua](https://github.com/howesteve/elegua) ⭐ 83 | 🐛 2 | 🌐 Svelte | 📅 2024-03-03 - Small (< 180LoC), fast, easy, full featured SPA router
 * [@wjfe/n-savant](https://github.com/WJSoftware/wjfe-n-savant) ⭐ 61 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-30 - Fast, reactive router with always-on path and hash routing, and the router that invented multi-hash routing.
 * [ufbr](https://github.com/zakarialaoui10/ufbr) ⭐ 25 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - An Universal File Based Router with Svelte support.
@@ -382,7 +382,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ## Dev Tools
 
-* [Frontman](https://github.com/frontman-ai/frontman) ⭐ 744 | 🐛 215 | 🌐 ReScript | 📅 2026-11-28 - Open-source AI coding agent that lives in your browser with click-to-edit and hot reload for Svelte apps.
+* [Frontman](https://github.com/frontman-ai/frontman) ⭐ 747 | 🐛 216 | 🌐 ReScript | 📅 2026-11-30 - Open-source AI coding agent that lives in your browser with click-to-edit and hot reload for Svelte apps.
 
 ### Adapters
 
@@ -430,10 +430,10 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 ### Desktop
 
 * [Oxide-Lab](https://github.com/FerrisMind/oxide-lab) ⭐ 120 | 🐛 0 | 🌐 Rust | 📅 2026-08-12 - Privacy-focused local LLM chat application built with Svelte 5 frontend and Rust backend using the `candle` ML framework.
-* [PR Cockpit](https://github.com/theolundqvist/pr-cockpit) ⭐ 54 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-27 - An extremely fast GitHub for reviewing pull requests: PRs open in about 20 ms. Keyboard-first, with a CLI for coding agents. Svelte 5 runes UI over a Bun server.
-* [Zephyr](https://github.com/Prismo-Studio/Zephyr) ⭐ 28 | 🐛 0 | 🌐 Rust | 📅 2026-11-28 - Open-source mod manager for PC games with built-in Archipelago multiworld randomizer support, built with Svelte 5 and Tauri 2.
+* [PR Cockpit](https://github.com/theolundqvist/pr-cockpit) ⭐ 54 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-30 - An extremely fast GitHub for reviewing pull requests: PRs open in about 20 ms. Keyboard-first, with a CLI for coding agents. Svelte 5 runes UI over a Bun server.
+* [Zephyr](https://github.com/Prismo-Studio/Zephyr) ⭐ 29 | 🐛 0 | 🌐 Rust | 📅 2026-11-28 - Open-source mod manager for PC games with built-in Archipelago multiworld randomizer support, built with Svelte 5 and Tauri 2.
 * [NiceDB](https://github.com/maxib0n/NiceDB) ⭐ 20 | 🐛 0 | 🌐 Rust | 📅 2026-11-15 - Desktop database client for PostgreSQL, MySQL, MongoDB, Redis and twenty other engines, with a Svelte 5 interface in a Tauri 2 shell.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
